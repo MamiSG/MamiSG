@@ -12,7 +12,7 @@
 | Projeto | O que é | Tecnologias |
 |---------|---------|-------------|
 | [**UXAcessível**](https://github.com/MamiSG/UXAcessivel) | App mobile para pessoas com deficiência motora, testado com um usuário com tetraplegia. Meu TCC. · [Estudo de caso](https://mamisg.github.io/portfolio/UXAcessivel/index.html) | Flutter, Dart, WCAG 2.1 |
-| [**Qual a Boa?**](https://github.com/MamiSG/qual-a-boa) | App para encontrar bares, eventos e promoções perto de você. Projeto em equipe da faculdade. · [Página do projeto](https://mamisg.github.io/portfolio/QUAL%20A%20BOA/index.html) | React, TypeScript, Flask, Figma |
+| [**Qual a Boa?**](https://mamisg.github.io/portfolio/QUAL%20A%20BOA/index.html) | App para encontrar bares, eventos e promoções perto de você. Projeto em equipe na Unicesumar, do brainstorming ao protótipo. · [Notion do projeto](https://pepper-price-dfc.notion.site/Qual-a-Boa-3cfc2d075b7e80959903e76128a7be88) | Figma, Notion, pesquisa de mercado |
 | [**Portfólio**](https://github.com/MamiSG/portfolio) | Meu site pessoal, com animações em GSAP e Rive e versão em inglês. | HTML, CSS, JavaScript |
 
 ### Ferramentas
